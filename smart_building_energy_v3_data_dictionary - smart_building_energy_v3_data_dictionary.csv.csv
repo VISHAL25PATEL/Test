@@ -1,0 +1,35 @@
+feature,source,description,unit,availability
+record_id,Synthetic,Unique record identifier.,-,At prediction time
+date,Original,Timestamp of the current 10-minute observation.,yyyy-mm-dd hh:mm:ss,At prediction time
+current_energy,Original (renamed Appliances),Appliance energy consumption in the current 10-minute interval.,Wh,At prediction time
+lights,Original,Energy used by light fixtures in the current 10-minute interval.,Wh,At prediction time
+T1,Original,Temperature in the kitchen.,deg C,At prediction time
+RH_1,Original,Relative humidity in the kitchen.,%,At prediction time
+T2,Original,Temperature in the living room.,deg C,At prediction time
+RH_2,Original,Relative humidity in the living room.,%,At prediction time
+T3,Original,Temperature in the laundry room.,deg C,At prediction time
+RH_3,Original,Relative humidity in the laundry room.,%,At prediction time
+T4,Original,Temperature in the office room.,deg C,At prediction time
+RH_4,Original,Relative humidity in the office room.,%,At prediction time
+T5,Original,Temperature in the bathroom.,deg C,At prediction time
+RH_5,Original,Relative humidity in the bathroom.,%,At prediction time
+T6,Original,Temperature in the outside the building (north side).,deg C,At prediction time
+RH_6,Original,Relative humidity in the outside the building (north side).,%,At prediction time
+T7,Original,Temperature in the ironing room.,deg C,At prediction time
+RH_7,Original,Relative humidity in the ironing room.,%,At prediction time
+T8,Original,Temperature in the teenager room 2.,deg C,At prediction time
+RH_8,Original,Relative humidity in the teenager room 2.,%,At prediction time
+T9,Original,Temperature in the parents room.,deg C,At prediction time
+RH_9,Original,Relative humidity in the parents room.,%,At prediction time
+T_out,Original,"Outdoor temperature. Weather reading from the nearest airport weather station (Chievres, Belgium).",deg C,At prediction time
+Press_mm_hg,Original,"Atmospheric pressure. Weather reading from the nearest airport weather station (Chievres, Belgium).",mm Hg,At prediction time
+RH_out,Original,"Outdoor relative humidity. Weather reading from the nearest airport weather station (Chievres, Belgium).",%,At prediction time
+Windspeed,Original,"Wind speed. Weather reading from the nearest airport weather station (Chievres, Belgium).",m/s,At prediction time
+Visibility,Original,"Visibility. Weather reading from the nearest airport weather station (Chievres, Belgium).",km,At prediction time
+Tdewpoint,Original,"Dew point temperature. Weather reading from the nearest airport weather station (Chievres, Belgium).",deg C,At prediction time
+rv1,Original,Random variable included in the original UCI dataset.,-,At prediction time
+rv2,Original,Random variable included in the original UCI dataset.,-,At prediction time
+occupancy_level,Synthetic,"Estimated building occupancy category (low, medium, high) from the building management system.",category,At prediction time
+tariff_band,Synthetic,"Electricity tariff band from the utility time-of-use schedule (off_peak, standard, peak).",category,At prediction time
+energy_efficiency_index,Synthetic,Energy-efficiency indicator computed by the building management system at the end of each 30-minute reconciliation window starting at the current timestamp.,index,End of reconciliation window
+energy_30min_ahead,Original (shifted),Appliance energy consumption measured 30 minutes after the current observation. Regression target.,Wh,Target
